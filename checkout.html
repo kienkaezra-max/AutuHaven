@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Checkout — AutoHaven</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body data-page="checkout">
+  <div class="header"></div><div class="welcome hidden"></div>
+  <main class="container">
+    <h1 class="title">Checkout</h1>
+    <div class="grid" style="grid-template-columns:1fr .5fr; gap:24px">
+      <form id="orderForm" class="card p">
+        <b>Contact</b>
+        <label class="label">Full Name</label>
+        <input class="input" name="name" required placeholder="John Doe"/>
+        <label class="label">Email</label>
+        <input class="input" name="email" required type="email" placeholder="you@example.com"/>
+        <label class="label">Phone</label>
+        <input class="input" name="phone" required placeholder="+234 801 234 5678"/>
+        <label class="label">Address</label>
+        <input class="input" name="address" required placeholder="Street, City, Country"/>
+        <div class="section">
+          <b>Payment Mode</b>
+          <div class="tabs">
+            <div class="tab active">Demo (Mock)</div>
+            <div class="tab">Real (Stripe/PayPal stub)</div>
+          </div>
+          <p class="note">Demo checkout: no card required. You’ll see a confirmation page.</p>
+        </div>
+        <button class="btn" type="submit">Place Demo Order</button>
+      </form>
+
+      <div class="order-summary">
+        <b>Order Summary</b>
+        <div id="cartList"></div>
+        <div class="meta" style="margin-top:12px"><span>Total</span><span id="total" class="price">$0</span></div>
+      </div>
+    </div>
+  </main>
+  <footer class="footer"><div class="container">© 2025 AutoHaven</div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
