@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,22 +8,10 @@
   <link rel="stylesheet" href="styles.css"/>
 </head>
 <body data-page="catalog">
-  <div class="header"></div><div class="welcome hidden"></div>
+  <div class="header"></div>
   <main class="container">
     <h1 class="title">Catalog</h1>
-    <div class="tabs">
-      <input id="q" class="input" placeholder="Quick search..." style="max-width:260px"/>
-      <select id="brand" class="input" style="max-width:200px"></select>
-      <select id="type" class="input" style="max-width:160px"></select>
-      <select id="sort" class="input" style="max-width:180px">
-        <option value="">Sort</option>
-        <option value="newest">Newest</option>
-        <option value="price-asc">Price: Low → High</option>
-        <option value="price-desc">Price: High → Low</option>
-      </select>
-    </div>
     <div id="catalogGrid" class="grid"></div>
-    <p id="none" class="note" style="display:none">Not available. Try another search.</p>
   </main>
   <footer class="footer"><div class="container">© 2025 AutoHaven</div></footer>
   <script src="script.js"></script>
