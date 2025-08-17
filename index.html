@@ -1,41 +1,21 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>AutoHaven — Luxury Cars</title>
-  <link rel="stylesheet" href="styles.css"/>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AutoHaven</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-<body data-page="home">
-  <div class="header"></div>
-  <main>
-    <section class="hero">
-      <div class="slide-bg"></div>
-      <div class="carousel"></div>
-      <div class="hero-inner">
-        <div class="tagline">Search. Discover. Drive.</div>
-        <h1 class="title">Luxury Awaits</h1>
-        <p class="note">Explore the world’s finest cars with AutoHaven.</p>
-      </div>
-    </section>
+<body>
+  <!-- Search Bar -->
+  <header class="search-header">
+    <input type="text" id="searchInput" placeholder="Search for a car (e.g. Ferrari, Urus, Bugatti)...">
+    <button onclick="searchCars()">🔍</button>
+  </header>
 
-    <div class="container">
-      <!-- Netflix-style rows -->
-      <div id="rows"></div>
+  <!-- Popout Search Results -->
+  <div id="searchResults" class="search-popout"></div>
 
-      <!-- Featured grid -->
-      <section class="section">
-        <h2>Featured Luxury</h2>
-        <div id="featuredGrid" class="grid"></div>
-      </section>
-
-      <section class="section">
-        <div class="note" id="fact">Loading fun fact...</div>
-      </section>
-    </div>
-  </main>
-  <footer class="footer"><div class="container">© 2025 AutoHaven</div></footer>
   <script src="script.js"></script>
 </body>
 </html>
